@@ -1,7 +1,7 @@
 This is a curated list of Alloy4Fun examples.
 
 * [Mobile phone](http://alloy4fun.inesctec.pt/DWaeee25LYtTNvJN8)
-* [Course enrolment management](http://alloy4fun.inesctec.pt/xe9fdhwqCqKgChxbx)
+* [Course enrolment management](http://alloy4fun.inesctec.pt/e7EaWvqPmtarxMzPD)
 * [Dynamic memory manager](http://alloy4fun.inesctec.pt/EvHauGwoERQ3HHGfc)
 * [Online auction system](http://alloy4fun.inesctec.pt/ri2bbMKEkonsY66v3)
 * [Java class system](http://alloy4fun.inesctec.pt/g8dYNQd3ys3MjbHoL)
