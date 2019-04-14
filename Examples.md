@@ -6,5 +6,5 @@ This is a curated list of Alloy4Fun examples.
 * [Online auction system](http://alloy4fun.inesctec.pt/TGqayTbD8y3o45Pdt)
 * [Java class system](http://alloy4fun.inesctec.pt/Yn4kfCkXsukm95YeG)
 * [Academic reviewing system](http://alloy4fun.inesctec.pt/9WskZuc4JyLJspFyv)
-* [CV management platform](http://alloy4fun.inesctec.pt/4KYLfsxtvCNJThFpp)
+* [CV management platform](http://alloy4fun.inesctec.pt/BsBnyebtwiREzW6re)
 * [Automated production line](http://alloy4fun.inesctec.pt/xoJz9NfK4o8Gs2eDH)
