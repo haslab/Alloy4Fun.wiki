@@ -1,10 +1,8 @@
 This is a curated list of Alloy4Fun examples.
 
-* [Mobile phone](http://alloy4fun.inesctec.pt/DWaeee25LYtTNvJN8)
-* [Course enrolment management](http://alloy4fun.inesctec.pt/e7EaWvqPmtarxMzPD)
-* [Dynamic memory manager](http://alloy4fun.inesctec.pt/Hx6prRrbbwn54Sit5)
-* [Online auction system](http://alloy4fun.inesctec.pt/TGqayTbD8y3o45Pdt)
-* [Java class system](http://alloy4fun.inesctec.pt/Yn4kfCkXsukm95YeG)
-* [Academic reviewing system](http://alloy4fun.inesctec.pt/9WskZuc4JyLJspFyv)
-* [CV management platform](http://alloy4fun.inesctec.pt/BsBnyebtwiREzW6re)
-* [Automated production line](http://alloy4fun.inesctec.pt/PvRmntbLi4mGQvvyA)
+* [File system trash can](http://alloy4fun.inesctec.pt/WJdLnDL78m7mM7W4J)
+* [Course enrolment management](http://alloy4fun.inesctec.pt/i5u2pjKJt6Bz227QT)
+* [Graph properties](http://alloy4fun.inesctec.pt/28fwdmjL79X4SQ9EP)
+* [Labelled transition system](http://alloy4fun.inesctec.pt/gqS3qTTn4B62NYmJX)
+* [CV management platform](http://alloy4fun.inesctec.pt/X72J6js9fA3CKYQWX)
+* [Automated production line](http://alloy4fun.inesctec.pt/PKy7chamCieZyCix5)
